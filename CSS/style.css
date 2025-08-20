@@ -1,0 +1,96 @@
+/* إعدادات أساسية */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+}
+
+/* صورة الخلفية في الهيدر */
+.bg {
+  position: absolute;
+  top: 0;
+  right: 0; /* على اليمين */
+  width: 65%; /* حجم أكبر */
+  max-width: none;
+  height: auto;
+  z-index: -1;
+}
+
+/* أزرار القوائم */
+.navbar-nav .nav-link {
+  font-weight: bold;
+  color: #42495b !important;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #330099 !important;
+}
+
+/* زر تسجيل الدخول */
+.btn-warning {
+  border-radius: 20px;
+  font-size: 0.9rem;
+  padding: 6px 18px;
+}
+
+.btn-primary {
+  background: linear-gradient(to right, #330099, #3333cc);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to right, #2a007d, #2a2ab0);
+}
+
+/* شكل البطاقات */
+.rounded-4 {
+  border-radius: 20px;
+}
+
+/* قسم Biograph */
+#Biograph img,
+#OURSERVICES img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* النصوص داخل الأقسام */
+#Biograph p,
+#OURSERVICES p {
+  color: #555;
+}
+
+/* خدماتنا */
+#OURSERVICES .p1 {
+  color: #7e76f9;
+  font-weight: bold;
+}
+
+#OURSERVICES h1 {
+  color: #42495b;
+}
+
+#OURSERVICES .col {
+  transition: transform 0.3s ease-in-out;
+}
+
+#OURSERVICES .col:hover {
+  transform: translateY(-5px);
+}
+
+/* أزرار داخل الأقسام */
+#Biograph button,
+#OURSERVICES button {
+  padding: 10px 20px;
+  color: white;
+  background: linear-gradient(to right, #330099, #3333cc);
+  border-radius: 20px;
+  border: none;
+  font-size: medium;
+}
+
+#Biograph button:hover,
+#OURSERVICES button:hover {
+  background: linear-gradient(to right, #2a007d, #2a2ab0);
+}
